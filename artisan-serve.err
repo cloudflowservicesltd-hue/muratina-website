@@ -1,0 +1,1 @@
+PHP Fatal error:  Type of App\Filament\Pages\SiteSettings::$navigationGroup must be UnitEnum|string|null (as in class Filament\Pages\Page) in C:\Users\steve\Desktop\muratina website\app\Filament\Pages\SiteSettings.php on line 16

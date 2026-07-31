@@ -1,0 +1,38 @@
+
+   Symfony\Component\ErrorHandler\Error\FatalError 
+
+  Type of App\Filament\Pages\SiteSettings::$navigationGroup must be UnitEnum|string|null (as in class Filament\Pages\Page)
+
+  at app\Filament\Pages\SiteSettings.php:16
+     12▕ use Filament\Pages\Page;
+     13▕ use Filament\Schemas\Schema;
+     14▕ use Filament\Support\Icons\Heroicon;
+     15▕ 
+  ➜  16▕ class SiteSettings extends Page implements HasForms
+     17▕ {
+     18▕     use InteractsWithForms;
+     19▕ 
+     20▕     protected string $view = 'filament.pages.site-settings';
+
+
+   Whoops\Exception\ErrorException 
+
+  Type of App\Filament\Pages\SiteSettings::$navigationGroup must be UnitEnum|string|null (as in class Filament\Pages\Page)
+
+  at app\Filament\Pages\SiteSettings.php:16
+     12▕ use Filament\Pages\Page;
+     13▕ use Filament\Schemas\Schema;
+     14▕ use Filament\Support\Icons\Heroicon;
+     15▕ 
+  ➜  16▕ class SiteSettings extends Page implements HasForms
+     17▕ {
+     18▕     use InteractsWithForms;
+     19▕ 
+     20▕     protected string $view = 'filament.pages.site-settings';
+
+  1   vendor\filp\whoops\src\Whoops\Run.php:520
+      Whoops\Run::handleError()
+
+  2   [internal]:0
+      Whoops\Run::handleShutdown()
+

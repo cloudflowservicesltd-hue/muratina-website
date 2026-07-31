@@ -1,0 +1,15 @@
+The "2.5" constraint for "blade-ui-kit/blade-heroicons" appears too strict and will likely not match what you want. See https://getcomposer.org/constraints
+./composer.json has been updated
+Running composer update blade-ui-kit/blade-heroicons --with-all-dependencies
+Loading composer repositories with package information
+Updating dependencies
+Your requirements could not be resolved to an installable set of packages.
+
+  Problem 1
+    - Root composer.json requires blade-ui-kit/blade-heroicons 2.5 -> satisfiable by blade-ui-kit/blade-heroicons[2.5.0].
+    - Root composer.json requires laravel/framework ^13.8 -> satisfiable by laravel/framework[v13.8.0, ..., v13.20.0].
+    - blade-ui-kit/blade-heroicons 2.5.0 requires illuminate/support ^9.0|^10.0|^11.0 -> satisfiable by illuminate/support[v9.0.0, ..., v9.52.16, v10.0.0, ..., v10.49.0, v11.0.0, ..., v11.51.0].
+    - Only one of these can be installed: illuminate/support[v11.41.1, ..., v11.51.0, v12.0.0, ..., v12.64.0, v13.0.0, ..., v13.20.0], laravel/framework[v13.8.0, ..., v13.20.0]. laravel/framework replaces illuminate/support and thus cannot coexist with it.
+
+
+Installation failed, reverting ./composer.json and ./composer.lock to their original content.

@@ -1,0 +1,133 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+/* ------------------------------------------------------------------ */
+/* Brand theme — heritage / earth palette                              */
+/* ------------------------------------------------------------------ */
+@theme {
+    /* Fonts */
+    --font-display: 'Playfair Display', ui-serif, Georgia, serif;
+    --font-body:    'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-script:  'Cormorant Garamond', ui-serif, Georgia, serif;
+
+    /* Brand palette */
+    --color-muratina-50:  #faf6ef;
+    --color-muratina-100: #f3ead7;
+    --color-muratina-200: #e6d3a8;
+    --color-muratina-300: #d3b273;
+    --color-muratina-400: #b8924c;
+    --color-muratina-500: #9a7333;
+    --color-muratina-600: #7a5a26;
+    --color-muratina-700: #5b431c;
+    --color-muratina-800: #3d2c13;
+    --color-muratina-900: #22170a;
+
+    --color-earthen-50:  #f5f1ea;
+    --color-earthen-100: #e9e0cd;
+    --color-earthen-200: #cdb88c;
+    --color-earthen-300: #a98b54;
+    --color-earthen-400: #806537;
+    --color-earthen-500: #5d4a26;
+
+    --color-leaf-50:  #eef5ec;
+    --color-leaf-100: #cfe2c9;
+    --color-leaf-200: #a3c69c;
+    --color-leaf-300: #6fa169;
+    --color-leaf-400: #3f7e3a;
+    --color-leaf-500: #2c5e29;
+
+    --color-whatsapp: #25D366;
+    --color-whatsapp-dark: #128C7E;
+}
+
+/* ------------------------------------------------------------------ */
+/* Base                                                                  */
+/* ------------------------------------------------------------------ */
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+    body {
+        font-family: var(--font-body);
+        background-color: var(--color-muratina-50);
+        color: var(--color-muratina-900);
+        -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4, h5 {
+        font-family: var(--font-display);
+        color: var(--color-muratina-900);
+        letter-spacing: -0.01em;
+    }
+}
+
+/* ------------------------------------------------------------------ */
+/* Components                                                            */
+/* ------------------------------------------------------------------ */
+@layer components {
+    .container-narrow {
+        @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+    }
+
+    .btn-whatsapp {
+        @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold text-white shadow-md transition-all duration-200;
+        background-color: var(--color-whatsapp);
+    }
+    .btn-whatsapp:hover {
+        background-color: var(--color-whatsapp-dark);
+        transform: translateY(-1px);
+        box-shadow: 0 10px 20px -10px rgba(37, 211, 102, 0.6);
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold text-white shadow-md transition-all duration-200;
+        background-color: var(--color-muratina-700);
+    }
+    .btn-primary:hover {
+        background-color: var(--color-muratina-800);
+        transform: translateY(-1px);
+    }
+
+    .btn-outline {
+        @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold border-2 transition-all duration-200;
+        border-color: var(--color-muratina-700);
+        color: var(--color-muratina-800);
+    }
+    .btn-outline:hover {
+        background-color: var(--color-muratina-700);
+        color: white;
+    }
+
+    .card {
+        @apply bg-white rounded-2xl shadow-sm hover:shadow-lg transition-shadow duration-300;
+    }
+
+    .pill {
+        @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium;
+        background-color: var(--color-muratina-100);
+        color: var(--color-muratina-800);
+    }
+
+    .heading-script {
+        font-family: var(--font-script);
+        font-style: italic;
+        color: var(--color-muratina-600);
+    }
+}
+
+/* Bottle gradient hero overlay */
+.hero-overlay {
+    background: linear-gradient(
+        105deg,
+        rgba(34, 23, 10, 0.85) 0%,
+        rgba(61, 44, 19, 0.7) 50%,
+        rgba(91, 67, 28, 0.4) 100%
+    );
+}
+
+/* Subtle African-inspired pattern (SVG embedded as background) */
+.african-pattern {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'><g fill='%23d3b273' fill-opacity='0.18'><path d='M30 0l15 15-15 15-15-15z'/><circle cx='30' cy='30' r='4'/></g></svg>");
+    background-repeat: repeat;
+}
